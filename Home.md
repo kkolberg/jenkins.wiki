@@ -4,5 +4,5 @@
 * [[Sonar]]
 * [[Sonar-Runner]]
 
-**[[Jenkins-Jobs]]**
+**[[Jenkins Jobs]]**
 * [[Create-Job]]
