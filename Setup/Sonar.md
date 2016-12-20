@@ -7,6 +7,7 @@
   rm -rf sonarqube-5.6.4.zip
   sudo mv sonarqube-5.6.4 /usr/local/
   sudo ln -s /usr/local/sonarqube-5.6.4/ /usr/local/sonar
+  sudo ln -s /usr/local/sonar/bin/linux-x86-64/sonar.sh /usr/bin/sonar
   ```
 
 2. Create mysql instance in aws. Make sure it is on the same vpc as ec2.
@@ -31,7 +32,8 @@
 9. Add SONAR_HOME
 
   ```sh
-  sudo vi ~/.bash_profile
+  sudo touch /etc/profile.d/sonar.sh
+  sudo vi /etc/profile.d/sonar.sh
   ```
 
   Add the following, also add $SONAR_HOME to the path:
@@ -67,7 +69,7 @@
   # Short-Description: SonarQube system (www.sonarsource.org)
   # Description: SonarQube system (www.sonarsource.org)
   ### END INIT INFO
-  
+
   /usr/bin/sonar $*
   ```
 

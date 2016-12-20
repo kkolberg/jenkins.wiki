@@ -6,6 +6,19 @@
   sudo wget -O /etc/yum.repos.d/jenkins.repo http://pkg.jenkins-ci.org/redhat/jenkins.repo
   sudo rpm --import https://jenkins-ci.org/redhat/jenkins-ci.org.key
   sudo yum install -y jenkins
+  sudo usermod -a -G nvmusers jenkins
+  sudo vi /etc/sysconfig/jenkins
+  ```
+
+  Add 
+
+  ```
+  source /etc/profile
+  ```
+
+  Then:
+  
+  ```sh
   sudo service jenkins start
   sudo chkconfig jenkins on
   ```
