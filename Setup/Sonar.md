@@ -83,3 +83,5 @@
 11. In your browser go to ec2's address and port 9000.
 12. Default user and password is admin
 13. Setup admin account with real password
+14. Go to Administration->Security
+15. Remove the "Anyone" group from everything, replace with sonar-user

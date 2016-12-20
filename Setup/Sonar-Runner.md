@@ -7,7 +7,7 @@
   unzip sonar-runner-dist-2.4.zip
   rm -rf sonar-runner-dist-2.4.zip
   sudo mv sonar-runner-2.4 /usr/local/
-  sudo ln -s /usr/local/sonar-runner-2.4/bin/sonar-runner /usr/local/sonar-runner
+  sudo ln -s /usr/local/sonar-runner-2.4/bin/sonar-runner /usr/bin/sonar-runner
   sudo vi /usr/local/sonar-runner-2.4/conf/sonar-runner.properties
   ```
 
