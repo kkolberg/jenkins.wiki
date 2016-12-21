@@ -91,3 +91,5 @@
   * Set Secret to aws_access_key_id from aws
   * Set ID to AWS_ACCESS_KEY_ID
   * Repeat for aws_secret_access_key, but name it AWS_SECRET_ACCESS_KEY
+
+11. Enable any groovy signatures that the jobs might need
