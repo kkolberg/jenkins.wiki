@@ -62,8 +62,8 @@
 
   * Open the Scriptler page in jenkins
   * Add new Script
-  * Set Id and Name to Tags
-  * Paste groovy code from getTags.groovy
+  * Set Id and Name to TagBranhes
+  * Paste groovy code from getTagsBranches.groovy
   * Submit
   * Reopen Script to edit
   * Enable Define script parameters
