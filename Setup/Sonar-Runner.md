@@ -15,5 +15,9 @@
 
   ```
   sonar.host.url=http://localhost:9000
-  sonar.jdbc.url
+  sonar.jdbc.url=
+  
+  sonar.forceAuthentication=true
+  sonar.login=
+  sonar.password=
   ```

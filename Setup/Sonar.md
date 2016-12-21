@@ -85,3 +85,4 @@
 13. Setup admin account with real password
 14. Go to Administration->Security
 15. Remove the "Anyone" group from everything, replace with sonar-user
+16. Create user for sonar-runner to use
