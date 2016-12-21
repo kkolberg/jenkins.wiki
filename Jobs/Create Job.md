@@ -7,15 +7,19 @@
 1. Enable discard old builds
 1. Specify number of days and/or max number of builds to keep
 1. Set build trigger
+1. Enable This project is parameterized
+    * add Readonly String Parameter
+    * name it SSH_REPO
+    * set repo's ssh url
 1. Under Pipeline select Pipeline script from SCM
-1. Select Git as SCM
-1. Set the ssh address to jenkins repo
-1. Select jenkins-git as Credentials
-1. Set path to the job groovy script
+    * Select Git as SCM
+    * Set the ssh address to jenkins repo
+    * Select jenkins-git as Credentials
+    * Set path to the job groovy script
 1. Save
 1. Test building job manually
 
-## Optional parameterized job
+## Optional Deploy specific tag
 
 1. Enable This project is parameterized
 2. Select Dynamic Choice Parameter (Scriptler)

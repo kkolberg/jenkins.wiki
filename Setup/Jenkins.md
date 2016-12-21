@@ -56,6 +56,7 @@
 
   * Dynamic Parameter Plug-in
   * Environment Injector Plugin
+  * Readonly Parameter Plugin
 
 8. Configure Dynamic Parameter Plug-in
 
