@@ -10,10 +10,16 @@
   sudo vi /etc/sysconfig/jenkins
   ```
 
-  Add 
+  Add: 
 
   ```
   source /etc/profile
+  ```
+
+  Set:
+
+  ```
+  JENKINS_ARGS="--prefix=/jenkins"
   ```
 
   Then:
@@ -93,3 +99,7 @@
   * Repeat for aws_secret_access_key, but name it AWS_SECRET_ACCESS_KEY
 
 11. Enable any groovy signatures that the jobs might need
+12. Configure url so Jenkins knows how to refer to itself
+
+  * Under Manage Jenkins > Configure System look for section Jenkins Location
+  * Set Global Jenkins URL to https://<base url>/jenkins/

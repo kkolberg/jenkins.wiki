@@ -18,7 +18,17 @@
   sudo vi /usr/local/sonar/conf/sonar.properties
   ```
 
-5. Uncomment and set sonar.jdbc.username, sonar.jdbc.password, and sonar.jdbc.url
+  Set:
+
+  ```
+  sonar.web.host=127.0.0.1
+  sonar.web.context=/sonar
+  sonar.jdbc.username=<value>
+  sonar.jdbc.password=<value>
+  sonar.jdbc.url=<value>
+  ```
+
+6. Uncomment and set sonar.jdbc.username, sonar.jdbc.password, and sonar.jdbc.url
 7. Save file
 8. Run the following to start sonar
 

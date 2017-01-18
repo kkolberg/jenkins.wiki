@@ -14,10 +14,10 @@
 2. Set the following:
 
   ```
-  sonar.host.url=http://localhost:9000
-  sonar.jdbc.url=
+  sonar.host.url=http://127.0.0.1/sonar:9000
+  sonar.jdbc.url=<value>
   
   sonar.forceAuthentication=true
-  sonar.login=
-  sonar.password=
+  sonar.login=<value>
+  sonar.password=<value>
   ```
